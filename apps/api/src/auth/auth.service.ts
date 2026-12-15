@@ -78,6 +78,7 @@ export class AuthService {
         id: user.id,
         login: user.login,
         displayName: user.displayName,
+        createdAt: user.createdAt,
       },
     }
   }

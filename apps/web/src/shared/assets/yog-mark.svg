@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="164" viewBox="0 0 192 164">
+  <defs>
+    <linearGradient id="yog-gradient" x1="7" y1="-7" x2="185" y2="171" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B28CFF"/>
+      <stop offset="1" stop-color="#875BEC"/>
+    </linearGradient>
+  </defs>
+  <path
+    fill="url(#yog-gradient)"
+    d="M 32 11
+       C 60 11 70 33 96 47.5
+       C 84 64 67 76 52 76.5
+       C 36 77 25 63 10 51
+       C -9 35 5 11 32 11
+       Z
+       M 43 78
+       C 76 87 103 51 124 19
+       C 134 5 148 1 164 1
+       C 179 1 190.5 9 190.5 21
+       C 190.5 39 176 48 160.5 61
+       L 136 81
+       C 125 90 119.5 99 119.5 109
+       V 133
+       C 119.5 153 108 163 90.5 163
+       C 73 163 61.5 153 61.5 133
+       V 110
+       C 61.5 95 53 86 43 78
+       Z"
+  />
+</svg>

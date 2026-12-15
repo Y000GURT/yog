@@ -5,5 +5,25 @@
       "arguments": ["exec", "prettier", "--stdin-filepath", "{buffer_path}"]
     }
   },
-  "format_on_save": "on"
+  "format_on_save": "on",
+  "languages": {
+    "TSX": {
+      "code_actions_on_format": {
+        "source.fixAll.eslint": true
+      }
+    }
+  },
+  "lsp": {
+    "eslint": {
+      "settings": {
+        "nodePath": null,
+        "workingDirectory": {
+          "mode": "auto"
+        },
+        "codeActionOnSave": {
+          "rules": ["better-tailwindcss/*"]
+        }
+      }
+    }
+  }
 }
