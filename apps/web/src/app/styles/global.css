@@ -1,0 +1,7 @@
+@import 'tailwindcss' important;
+
+@config '../../shared/config/tailwind.config.ts';
+
+:root {
+  color-scheme: dark;
+}

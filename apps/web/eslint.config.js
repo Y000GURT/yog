@@ -1,4 +1,7 @@
+import { fileURLToPath } from 'node:url'
+
 import js from '@eslint/js'
+import betterTailwindcss from 'eslint-plugin-better-tailwindcss'
 import reactHooks from 'eslint-plugin-react-hooks'
 import reactRefresh from 'eslint-plugin-react-refresh'
 import { defineConfig, globalIgnores } from 'eslint/config'
@@ -17,6 +20,27 @@ export default defineConfig([
     ],
     languageOptions: {
       globals: globals.browser,
+    },
+  },
+  {
+    files: ['**/*.tsx'],
+    plugins: {
+      'better-tailwindcss': betterTailwindcss,
+    },
+    settings: {
+      'better-tailwindcss': {
+        entryPoint: fileURLToPath(
+          new URL('./src/app/styles/global.css', import.meta.url),
+        ),
+        rootFontSize: 16,
+      },
+    },
+    rules: {
+      'better-tailwindcss/enforce-canonical-classes': [
+        'warn',
+        { collapse: false },
+      ],
+      'better-tailwindcss/enforce-consistent-class-order': 'warn',
     },
   },
 ])

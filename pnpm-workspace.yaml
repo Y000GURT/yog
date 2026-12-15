@@ -1,2 +1,5 @@
 packages:
   - apps/*
+
+overrides:
+  eslint-plugin-better-tailwindcss>@valibot/to-json-schema: 1.7.1
