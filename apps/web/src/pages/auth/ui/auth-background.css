@@ -1,8 +1,78 @@
 .auth-background {
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: #08080b;
+}
+
+.auth-light,
+.auth-light::before,
+.auth-light::after,
+.auth-waves {
+  position: absolute;
+  inset: 0;
+}
+
+.auth-light::before {
+  content: '';
+  inset: -14%;
+  background:
+    radial-gradient(
+      ellipse 58% 64% at 21% 20%,
+      #8b5cf644,
+      #8b5cf61c 46%,
+      transparent 100%
+    ),
+    radial-gradient(
+      ellipse 55% 61% at 84% 83%,
+      #6366f133,
+      #6366f115 44%,
+      transparent 100%
+    );
+}
+
+.auth-light::after {
+  content: '';
+  inset: -5%;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");
+}
+
+.auth-waves {
   width: 100%;
   height: 100%;
-  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .auth-light {
+    transition: transform 1.6s ease-out;
+  }
+
+  .auth-light::before {
+    animation: auth-glow-drift 22s ease-in-out infinite alternate;
+  }
+
+  .auth-waves {
+    animation: auth-wave-drift 18s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes auth-glow-drift {
+  from {
+    transform: translate(-3%, 3%);
+  }
+  to {
+    transform: translate(3%, -3%);
+  }
+}
+
+@keyframes auth-wave-drift {
+  from {
+    transform: scale(1.02);
+  }
+  to {
+    transform: scale(1.08);
+  }
 }

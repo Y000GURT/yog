@@ -1,8 +1,8 @@
-import { Text, View } from '@tamagui/core'
+import { AuthForm } from '@/features/auth'
+import { View } from '@tamagui/core'
 
-import { AuthForm } from '../../../features/auth'
-import yogMark from '../../../shared/assets/yog-mark.svg'
-import { AuthBackground } from './AuthBackground'
+import { AuthBackground } from './AuthBackground.web'
+import { AuthLogo } from './AuthLogo.web'
 
 export function AuthPage() {
   return (
@@ -13,17 +13,10 @@ export function AuthPage() {
       <AuthBackground />
       <View
         aria-labelledby="entry-title"
-        className="w-full max-w-102.5 rounded-3xl border border-field bg-surface p-8"
+        className="relative z-10 w-full max-w-102.5 rounded-3xl border border-field bg-surface p-8"
       >
-        <View className="mb-8.5 flex-row items-center gap-3">
-          <img
-            src={yogMark}
-            alt=""
-            width={42}
-            height={36}
-            className="shrink-0"
-          />
-          <Text className="text-wordmark text-foreground">Yog</Text>
+        <View className="mb-8.5 items-start">
+          <AuthLogo />
         </View>
         <AuthForm />
       </View>
